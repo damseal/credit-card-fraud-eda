@@ -1,0 +1,14 @@
+# Data files (too large for GitHub, download instructions in README)
+data/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
